@@ -1,7 +1,7 @@
 export const skillsData = [
   {
     category: "Frontend & UI",
-    skills: ["React", "JavaScript (ES6+)", "Tailwind CSS", "HTML5 / CSS3", "Vite", "Responsive Design", "Figma"]
+    skills: ["React", "JavaScript (ES6+)", "Tailwind CSS", "HTML5 / CSS3", "Bootstrap", "Vite", "Responsive Design", "Figma"]
   },
   {
     category: "Backend & APIs",

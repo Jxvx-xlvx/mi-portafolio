@@ -13,11 +13,11 @@ export default function Certifications() {
         </h2>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div className="flex flex-wrap justify-center gap-5">
         {certificationsData.map((cert, idx) => (
           <div
             key={idx}
-            className="p-6 rounded-2xl border border-slate-800 bg-gradient-to-b from-slate-900/60 to-slate-950 p-6 flex flex-col justify-between hover:border-cyan-500/40 hover:-translate-y-1 transition-all"
+            className="w-full sm:w-72 p-6 rounded-2xl border border-slate-800 bg-gradient-to-b from-slate-900/60 to-slate-950 p-6 flex flex-col justify-between hover:border-cyan-500/40 hover:-translate-y-1 transition-all"
           >
             <div>
               <span className="text-[11px] font-mono font-semibold text-cyan-400 bg-cyan-950/60 border border-cyan-800 px-2 py-0.5 rounded">
@@ -30,9 +30,11 @@ export default function Certifications() {
                 {cert.issuer}
               </p>
             </div>
-            <div className="mt-4 pt-3 border-t border-slate-800 text-[11px] font-mono text-slate-500">
-              Año: {cert.date}
-            </div>
+            {cert.date && (
+              <div className="mt-4 pt-3 border-t border-slate-800 text-[11px] font-mono text-slate-500">
+                Año: {cert.date}
+              </div>
+            )}
           </div>
         ))}
       </div>

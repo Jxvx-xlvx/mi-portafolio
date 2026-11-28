@@ -17,37 +17,26 @@ export const experienceData = [
   },
   {
     id: 3,
-    period: "2024 - 2026",
-    role: "Ingeniería / TSU en Desarrollo de Software",
+    period: "2025 - 2027 (en curso)",
+    role: "Ingeniería en Desarrollo de Software",
     company: "Formación Universitaria",
-    description: "Especialización en desarrollo multiplataforma, metodologías ágiles (Scrum), seguridad de aplicaciones web bajo estándares OWASP y diseño de patrones de software.",
+    description: "Especialización en desarrollo multiplataforma, arquitectura y patrones de software, seguridad web bajo estándares OWASP y metodologías ágiles (Scrum).",
     tags: ["Arquitectura de Software", "OWASP", "Scrum", "Cloud"]
+  },
+  {
+    id: 4,
+    period: "2023 - 2025",
+    role: "TSU en Desarrollo de Software",
+    company: "Universidad Tecnológica de Tecamachalco",
+    description: "Formación como Técnico Superior Universitario en desarrollo de aplicaciones web, análisis y diseño de sistemas.",
+    tags: ["Desarrollo Web", "Análisis de Sistemas"]
   }
 ];
 
 export const certificationsData = [
   {
-    title: "Desarrollo Multiplataforma & Arquitectura Web",
-    issuer: "Formación Técnica Profesional",
-    date: "2026",
-    badge: "Full Stack"
-  },
-  {
-    title: "Seguridad en Aplicaciones Web & OWASP",
-    issuer: "Especialización Técnica",
-    date: "2026",
-    badge: "Seguridad"
-  },
-  {
-    title: "Diseño de Sistemas & Bases de Datos Relacionales",
-    issuer: "Certificación de Competencia",
-    date: "2025",
-    badge: "Databases"
-  },
-  {
-    title: "Control de Versiones & Flujos CI/CD con Git/GitHub",
-    issuer: "Workshops Profesionales",
-    date: "2025",
-    badge: "DevOps"
+    title: "Certificado en Excel",
+    issuer: "Centro de Estudios Compuinglés de Oriente",
+    badge: "Ofimática"
   }
 ];

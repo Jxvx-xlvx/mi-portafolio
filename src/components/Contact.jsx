@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import SocialCard from './SocialCard';
 
 const CONTACT_EMAIL = 'jvr5617@gmail.com';
 
@@ -99,6 +100,11 @@ ${formData.email}`;
             </a>
           </p>
         </form>
+      </div>
+
+      <div className="mt-14 flex flex-col items-center gap-4">
+        <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">También me encuentras en</p>
+        <SocialCard />
       </div>
     </section>
   );

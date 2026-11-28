@@ -40,6 +40,7 @@ export default function AboutBento() {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               Zona Horaria: UTC-6 (México)
             </div>
+            <div className="mt-2 text-slate-400 text-xs font-mono">Inglés: A2</div>
           </div>
         </div>
 

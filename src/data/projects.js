@@ -11,6 +11,17 @@ export const projectsData = [
     featured: true,
   },
   {
+    id: "luminous-spa",
+    types: ["frontend"],
+    title: "Luminous Spa",
+    category: "Web App / Spa",
+    description: "Aplicación web de spa desarrollada en equipo, con catálogo de servicios y secciones de reserva de citas y acceso.",
+    technologies: ["Firebase Hosting"],
+    githubUrl: "",
+    liveUrl: "https://luminousspa.web.app/index.html",
+    featured: true,
+  },
+  {
     id: "alpha-access",
     types: ["frontend"],
     title: "Alpha Access",

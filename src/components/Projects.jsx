@@ -81,16 +81,24 @@ export default function Projects() {
                 ))}
               </div>
 
-              <div className="flex items-center justify-between">
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 text-xs font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 px-4 py-2.5 rounded-xl transition-all shadow-[0_0_15px_rgba(6,182,212,0.35)]"
-                >
-                  <span>Ver Repositorio</span>
-                  <span>↗</span>
-                </a>
+              <div className="flex flex-wrap items-center gap-3">
+                {[
+                  { url: project.liveUrl, label: 'Ver Sitio' },
+                  { url: project.githubUrl, label: 'Ver Repositorio' },
+                ]
+                  .filter((link) => link.url)
+                  .map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 text-xs font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 px-4 py-2.5 rounded-xl transition-all shadow-[0_0_15px_rgba(6,182,212,0.35)]"
+                    >
+                      <span>{link.label}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  ))}
               </div>
             </div>
           </div>

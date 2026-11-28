@@ -113,7 +113,7 @@ export default function Hero() {
                 <span>Desarrollador de Software</span>
               </div>
               <p className="text-xs font-mono text-slate-400 flex items-center gap-1.5">
-                <span aria-hidden="true">📍</span> Tepeaca, Puebla, México <span className="text-slate-600">•</span> <span className="text-cyan-400 font-semibold">Ingeniero en Software</span>
+                <span aria-hidden="true">📍</span> Tepeaca, Puebla, México <span className="text-slate-600">•</span> <span className="text-cyan-400 font-semibold">TSU · Estudiante de Ingeniería</span>
               </p>
             </div>
           </div>
